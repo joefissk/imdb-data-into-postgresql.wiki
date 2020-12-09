@@ -1,4 +1,4 @@
-This will prepare the TSV files for SQL import. Edit the first 2 lines below (using a decent text editor) with the correct filesystem paths, then, paste the entire block of code into your terminal before you break for lunch.
+This will prepare the TSV files for SQL import. Edit the first 2 lines below (using a decent text editor) with the correct filesystem paths, then paste the entire block of code into your terminal before you break for lunch.
 CAUTION: only change `path/to/gz/downloads` and  `destination/directory` (do NOT change the backticks or the basename command)
 ```
 for GZIPTSV in /path/to/gz/downloads/*.gz; do zcat $GZIPTSV > /destination/directory/`basename $GZIPTSV .gz`; done && \
