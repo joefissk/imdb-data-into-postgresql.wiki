@@ -2,7 +2,7 @@ At the time of this writing (December 2020) there are 7 datasets available from 
 
 My interest here is not movies, I simply wanted to spend my day home from school playing Database Man.
 
-The instructions provided here presume recent versions (meaning, not deprecated or past their end-of-life) of PostgreSQL server, FreeBSD, and/or a GNU Linux platform.
+The instructions provided here presume recent (meaning, not deprecated or past their end-of-life) versions of PostgreSQL server, FreeBSD, and/or a GNU Linux platform.
 
 For instance:
 > I'm using PostgreSQL 13 on FreeBSD 12.2 in a KVM (kernel virtual machine) as the database server and Devuan Beowulf in a KVM as a desktop workstation. The KVMs are running on Gentoo Linux hosts. The TSV files get decomressed to a Debian 10 installation to be prepared for SQL import.
