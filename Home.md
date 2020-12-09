@@ -1,4 +1,4 @@
-At the time of this writing (December 2020) there are 7 datasets available from IMDb, and together they weigh just under 1 GiB. They decompress out to just under 6 GiB. The purpose of this how-to is not to have a complete copy of IMDb data for any type of production use. Again, these are simply subsets, not all-inclusive data dumps. APIs exist for querying against IMDb's currently available data.
+At the time of this writing (December 2020) there are 7 datasets available from IMDb, and together they weigh just under 1 GiB. They decompress out to just under 6 GiB. The purpose of this how-to is not to have a complete copy of IMDb data for any type of production use. These are simply subsets, not all-inclusive data dumps. APIs exist for querying IMDb's currently available data.
 
 My interest here is not movies, I simply wanted to spend my day home from school playing Database Man.
 
