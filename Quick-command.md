@@ -12,6 +12,10 @@ perl -p -i -e "s/$/'),/" *.tsv && \
 sed -i "1s/'/\"/g" *.tsv && \
 sed -i "1s/),$/)/" *.tsv && \
 sed -i '2iVALUES' *.tsv && \
-sed -i '1iINSERT INTO' *.tsv && \
+for FILENAME in *.tsv; do \
+INSERT=`basename $FILENAME .tsv | sed 's/\./\_/'`; \
+LINE="INSERT INTO imdbdump.$INSERT"; \
+sed -i "1i$LINE" `basename $FILENAME`; \
+done && \
 for FILENAME in *.tsv; do truncate -s-2 `basename $FILENAME` && echo "" >> `basename $FILENAME`; done && \
 perl -p -i -e "s/\'NULL\'/NULL/g" *.tsv
